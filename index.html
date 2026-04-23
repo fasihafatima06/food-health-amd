@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f0e8" />
+    <title>HyderabadBite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">HB</div>
+          <div>
+            <p class="eyebrow">HyderabadBite</p>
+            <h1>Simple meal tracking with Hyderabad dishes</h1>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+          <span>Theme</span>
+          <span class="theme-icon" id="themeIcon">◐</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero card">
+          <div class="hero-head">
+            <div>
+              <p class="greeting" id="greeting"></p>
+              <p class="subtle" id="dateLine"></p>
+            </div>
+            <span class="meal-badge" id="mealBadge"></span>
+          </div>
+
+          <div class="hero-stats">
+            <div class="streak-pill" id="streakPill"></div>
+            <div class="calorie-summary">
+              <div class="stat">
+                <span class="label">Consumed</span>
+                <strong id="consumedKcal">0</strong>
+              </div>
+              <div class="stat">
+                <span class="label">Target</span>
+                <strong id="targetKcal">0</strong>
+              </div>
+              <div class="stat">
+                <span class="label">Remaining</span>
+                <strong id="remainingKcal">0</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="breakdown" id="breakdownLine"></div>
+          </div>
+        </section>
+
+        <section class="card category-shell">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Pick a meal</p>
+              <h2>Breakfast, lunch, dinner</h2>
+            </div>
+            <p class="subtle">Only one category stays open at a time.</p>
+          </div>
+          <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <section class="card foods-shell">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow" id="foodsEyebrow">Breakfast options</p>
+              <h2 id="foodsTitle">Choose a dish</h2>
+            </div>
+            <p class="subtle" id="foodsHint">Open a meal category to browse dishes.</p>
+          </div>
+          <div class="foods-grid" id="foodsGrid"></div>
+        </section>
+
+        <section class="card chat-shell">
+          <div class="chat-head">
+            <div class="chat-brand">
+              <div class="chat-dot"></div>
+              <div>
+                <h2>HyderabadBite assistant</h2>
+                <p class="subtle">Rule-based, local only, and quick.</p>
+              </div>
+            </div>
+            <div class="mood-row" id="moodRow"></div>
+          </div>
+
+          <div class="chat-box" id="chatBox" aria-live="polite"></div>
+
+          <div class="chip-row" id="chipRow">
+            <button type="button" class="chip">What should I eat now?</button>
+            <button type="button" class="chip">Low calorie options</button>
+            <button type="button" class="chip">High protein</button>
+            <button type="button" class="chip">I feel heavy</button>
+          </div>
+
+          <form class="chat-form" id="chatForm">
+            <input id="chatInput" type="text" placeholder="Ask about a dish, calories, or how to feel better..." autocomplete="off" />
+            <button class="send-btn" type="submit">Send</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
